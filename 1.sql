@@ -15,8 +15,8 @@ CREATE TABLE Livro (
 
 CREATE TABLE Emprestimo (
     id INT AUTO_INCREMENT PRIMARY KEY,
-    id_aluno VARCHAR(20) NOT NULL,
-    id_livro VARCHAR(20) NOT NULL,
+    matrica_aluno VARCHAR(20) NOT NULL,
+    isbn_livro VARCHAR(20) NOT NULL,
     data_emprestimo DATE NOT NULL,
     data_devolucao DATE,
 
